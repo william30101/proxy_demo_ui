@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string-array name="auth_types">
+        <item>None</item>
+        <item>Basic</item>
+        <item>Digest</item>
+        <item>NTLM</item>
+        <item>Negotiate</item>
+    </string-array>
+</resources>
